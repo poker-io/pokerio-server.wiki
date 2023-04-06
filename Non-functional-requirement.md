@@ -1,6 +1,6 @@
 | Requirement | Number | Description
 --------------|--------|------------
-| Games running on the same time| 1000 (each with up to 8 players) | The server has to be able to handle at least 1000 games, each having up to 8 players, being played at once. Additionally, all games have to be fluid enough, per "Response time" row.
+| Games running on the same time| 1000 (each with up to 8 players) | The server has to be able to handle at least 1000 games, each having up to 8 players, being played at once. Additionally, all games have to be fluid enough, per "Response time" row
 | Availability | 99.9% | This takes into account availability of hosting service (Oracle Cloud) which is 99.95%
 |Test coverage| 50% | Production code should be test-covered at least in 50%
 | Security | | Protection against DDoS and SQL Injection attacks. The server should handle wrong data in queries
