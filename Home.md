@@ -1,4 +1,4 @@
-Welcome to the pokerio wiki! Here is the list of pages available:
+Welcome to the Pokerio wiki! Here is the list of pages available:
 
 [Vision](Vision) - where we describe what we want our project to accomplish
 
