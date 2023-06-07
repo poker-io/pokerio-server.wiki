@@ -8,3 +8,4 @@ Welcome to the Pokerio wiki! Here is the list of pages available:
 
 [User stories](User-Stories) – where we describe our user stories
 
+[Presentation](Project-Presentation) – presentation describing our project
