@@ -1,0 +1,1 @@
+[Here](https://docs.google.com/presentation/d/18Q33OjZoUa8mLB0owTTr5gV0c5l4w9mVPV-URrSWXSE/edit?usp=sharing) is a presentation of our project
